@@ -1,0 +1,548 @@
+
+/* =================================
+   FOCUSMATE - MAIN STYLESHEET
+   Your Study Life, In Focus.
+================================= */
+
+
+/* 1. COLOUR VARIABLES */
+
+:root {
+    --primary: #9275D8;
+    --primary-dark: #7859C4;
+    --primary-light: #EAE2FA;
+
+    --peach: #FFE1D3;
+    --coral: #F49A83;
+
+    --background: #FAF8F5;
+    --white: #FFFFFF;
+
+    --text: #393347;
+    --muted: #898496;
+    --border: #EEEAF2;
+}
+
+
+/* 2. GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background);
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+}
+
+.dashboard-container {
+    padding: 25px;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+.navbar {
+    min-height: 65px;
+}
+
+.navbar-brand {
+    color: var(--primary) !important;
+    font-size: 25px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    margin-left: 15px;
+    color: var(--text);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary);
+}
+
+
+/* 4. SIDEBAR */
+
+.sidebar {
+    background-color: var(--white);
+    border-radius: 18px;
+    padding: 25px 15px;
+    min-height: 650px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+.sidebar-title {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: var(--text);
+    padding: 14px 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    transform: translateX(4px);
+}
+
+.sidebar-note {
+    background-color: var(--peach);
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+
+/* 5. MAIN CONTENT */
+
+.main-content {
+    padding: 20px 30px;
+}
+
+.welcome-section {
+    margin-bottom: 30px;
+    animation: fadeIn 0.8s ease;
+}
+
+.welcome-section h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.welcome-section p {
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.welcome-label {
+    color: var(--primary) !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* 6. DASHBOARD CARDS */
+
+.dashboard-card {
+    background-color: var(--white);
+    border-radius: 18px;
+    padding: 25px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(120,90,150,0.08);
+}
+
+.dashboard-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.dashboard-card h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.purple-card {
+    background-color: var(--primary-light);
+}
+
+.peach-card {
+    background-color: var(--peach);
+}
+
+.progress {
+    height: 9px;
+    border-radius: 20px;
+    background-color: #F0EDF5;
+}
+
+.progress-bar {
+    background-color: var(--primary);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+
+/* 7. SECTION HEADINGS */
+
+.content-section {
+    margin-top: 35px;
+    scroll-margin-top: 20px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* 8. BUTTONS AND INPUTS */
+
+.btn {
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 10px;
+    border-color: var(--border);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(146,117,216,0.15);
+}
+
+
+/* 9. TASK AND HABIT LISTS */
+
+.task-list,
+.habit-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li,
+.habit-list li {
+    background-color: var(--background);
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.task-list li button,
+.habit-list li button {
+    margin-left: 5px;
+}
+
+.completed-task {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
+
+
+/* 10. HABIT PROGRESS */
+
+.habit-progress h6 {
+    font-weight: 600;
+}
+
+.habit-progress strong {
+    color: var(--primary);
+}
+
+.habit-progress small {
+    display: block;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.habit-progress .progress {
+    margin-top: 10px;
+}
+
+.habit-progress .progress-bar {
+    background-color: #63B58B;
+}
+
+
+/* 11. FOCUS TIMER */
+
+.timer-card {
+    text-align: center;
+}
+
+.timer-card h1 {
+    font-size: 65px;
+    color: var(--primary);
+    margin: 30px 0;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+}
+
+.timer-modes,
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.timer-modes {
+    margin-top: 10px;
+}
+
+
+/* 12. WEEKLY ANALYTICS */
+
+.weekly-summary {
+    margin-bottom: 20px;
+}
+
+.weekly-summary h4 {
+    font-size: 30px;
+    color: var(--primary);
+}
+
+.weekly-chart {
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    gap: 10px;
+    height: 220px;
+    padding-top: 20px;
+}
+
+.chart-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    height: 100%;
+    flex: 1;
+    gap: 10px;
+}
+
+.chart-bar {
+    width: 30px;
+    height: 0%;
+    min-height: 3px;
+    max-height: 175px;
+    background-color: var(--primary);
+    border-radius: 8px 8px 0 0;
+    transition: height 0.5s ease;
+}
+
+.chart-bar:hover {
+    background-color: var(--coral);
+}
+
+.chart-item span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* 13. STUDY TIPS CAROUSEL */
+
+.study-tip {
+    background-color: var(--primary-light);
+    border-radius: 12px;
+    padding: 35px 55px;
+    text-align: center;
+    color: var(--text);
+    min-height: 130px;
+}
+
+.study-tip h4 {
+    font-size: 20px;
+}
+
+.study-tip p {
+    margin-top: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(0.5);
+}
+
+
+/* 14. FOOTER */
+
+.footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 30px 10px;
+    margin-top: 30px;
+}
+
+
+/* 15. ABOUT AND CONTACT PAGES */
+
+.inner-page {
+    min-height: 75vh;
+    padding: 55px 15px;
+}
+
+.inner-card {
+    background-color: var(--white);
+    border-radius: 18px;
+    padding: 35px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+}
+
+.inner-page h1 {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+.inner-page p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.feature-box {
+    background-color: var(--primary-light);
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+}
+
+.feature-box h5 {
+    color: var(--text);
+}
+
+
+/* 16. ANIMATIONS */
+
+.dashboard-card,
+.sidebar a,
+button {
+    transition: all 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 17. RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .sidebar {
+        min-height: auto;
+        margin-bottom: 20px;
+    }
+
+    .sidebar-note {
+        margin-top: 15px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .dashboard-container {
+        padding: 12px;
+    }
+
+    .welcome-section h1 {
+        font-size: 27px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    .timer-card h1 {
+        font-size: 45px;
+    }
+
+    .chart-bar {
+        width: 18px;
+    }
+
+    .study-tip {
+        padding: 30px 35px;
+    }
+
+    .inner-card {
+        padding: 22px;
+    }
+
+}
